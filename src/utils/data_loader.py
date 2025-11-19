@@ -43,15 +43,30 @@ def get_preprocessed_data():
 
   return X_scaled, y, preprocessor
 
-def get_simple_data():
+# <<<<<<< HEAD
+# def get_simple_data():
+#   """
+#   version simplificada para pruebas rapidas 
+#   """
+#   X,y = make_classification(
+#       n_sample = 500, 
+#       n_features = 10,
+#       n_informative = 8,
+#       n_redundant = 2,
+#       random_state = 2025                         
+#   )
+#   return X,y
+# =======
+def get_enhaced_data():
   """
-  version simplificada para pruebas rapidas 
+  version mejorada con mas caracteristicas 
   """
   X,y = make_classification(
-      n_sample = 500, 
-      n_features = 10,
-      n_informative = 8,
-      n_redundant = 2,
-      random_state = 2025                         
+      n_samples = 2000,
+      n_features = 25,
+      n_informative=20,
+      n_redundant= 5,
+      random_state = 666
   )
-  return X,y
+  return X, y
+# >>>>>>> feature/data-preprocessing
