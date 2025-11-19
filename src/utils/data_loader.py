@@ -42,3 +42,16 @@ def get_preprocessed_data():
   X_scaled = preprocessor.scale_feature(X)
 
   return X_scaled, y, preprocessor
+
+def get_simple_data():
+  """
+  version simplificada para pruebas rapidas 
+  """
+  X,y = make_classification(
+      n_sample = 500, 
+      n_features = 10,
+      n_informative = 8,
+      n_redundant = 2,
+      random_state = 2025                         
+  )
+  return X,y
