@@ -25,3 +25,20 @@ def create_dataframe():
   df = pd.DataFrame(X, columns = feature_names)
   df["target"] = y
   return df
+
+# Actualizacion en la rama de preprocesamiento 
+def get_preprocessed_data():
+  """
+  Datos preprocesados listos para ML 
+  """
+  df = create_dataframe()
+  preprocessor = DataPreprocessor()
+
+  # Separar caracteristicas y  target 
+  X = df.drop("target", axis = 1)
+  y = df["target"]
+
+  # Preprocesar 
+  X_scaled = preprocessor.scale_feature(X)
+
+  return X_scaled, y, preprocessor
