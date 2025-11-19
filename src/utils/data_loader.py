@@ -42,3 +42,16 @@ def get_preprocessed_data():
   X_scaled = preprocessor.scale_feature(X)
 
   return X_scaled, y, preprocessor
+
+def get_enhaced_data():
+  """
+  version mejorada con mas caracteristicas 
+  """
+  X,y = make_classification(
+      n_samples = 2000,
+      n_features = 25,
+      n_informative=20,
+      n_redundant= 5,
+      random_state = 666
+  )
+  return X, y
